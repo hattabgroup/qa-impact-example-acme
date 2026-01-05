@@ -1,0 +1,14 @@
+version: 1
+scenarios:
+  - id: CART-001
+    title: A customer adds a product to the cart through the API
+    owner: team-cart
+    priority: critical
+    entry_points:
+      - rest: "POST /V1/acme/cart/items"
+    steps:
+      - "Call POST /V1/acme/cart/items with the SKU of a simple product"
+      - "Read the cart"
+    expected:
+      - outcome: "The cart has the product at its calculated price"
+        source: { type: qa-lead, ref: "acme-shop example" }

@@ -1,0 +1,5 @@
+{
+    "name": "acme/shop",
+    "description": "A synthetic Magento-shaped project for trying QA Impact",
+    "license": "MIT"
+}
